@@ -18,3 +18,5 @@ Example:
 1. [Heading Title Name](Heading-1-Sample)
 <div style="page-break-after: always"></div>
 Don't forget to replace spaces with "-"
+
+### Including YouTube Video Reference
