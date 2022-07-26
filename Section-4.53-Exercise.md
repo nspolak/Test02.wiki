@@ -27,6 +27,8 @@ The calculator app is used for basic math such as adding, subtracting, dividing,
 ### Open the Calculator App
 1. In the apps list, locate the calculator app
 2. Tap on it to open it. 
+<br>
+![Calculator](https://github.com/nspolak/Test02/blob/main/calculator.png)
 
 
 
