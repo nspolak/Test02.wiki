@@ -14,7 +14,7 @@ In your Github project wiki project explain the following:
 ## What the calculator app is used for
 The calculator app is used for basic math such as adding, subtracting, dividing, multiply, and percentages.
 
-## How to do Addition
+## How to do Addition on Calculator App
 ### Prerequisite: Have the calculator app installed on your mobile device
 1. In your mobile device, search for the "Play Store" app
 2. At the top in the search bar, type: "calculator"
@@ -27,8 +27,16 @@ The calculator app is used for basic math such as adding, subtracting, dividing,
 ### Open the Calculator App
 1. In the apps list, locate the calculator app
 2. Tap on it to open it. 
+<br> <br> ![Calculator](https://github.com/nspolak/Test02/blob/main/calculator.png)
 <br>
-![Calculator](https://github.com/nspolak/Test02/blob/main/calculator.png)
-
+<br>
+### Add the Cost of the Coffee and Sandwich
+1. In the calculator app tap on "1" for the price of the coffee ($1.00)
+    * "1" will appear on the screen in the input area
+2. Tap the "+" for addition
+    * "+" will appear on the screen in the input area
+3. Tap "2" for the price of the sandwich ($2.00)
+4. Tap the "=" symbol add the two values (1 and 2) together
+    * The result will be in the input area and display "3".
 
 
