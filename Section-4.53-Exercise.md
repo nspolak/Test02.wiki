@@ -14,7 +14,7 @@ In your Github project wiki project explain the following:
 ## What the calculator app is used for
 The calculator app is used for basic math such as adding, subtracting, dividing, multiply, and percentages.
 
-## How to sum up the the price of the coffee plus the price of the sandwich
+## How to do Addition
 ### Prerequisite: Have the calculator app installed on your mobile device
 1. In your mobile device, search for the "Play Store" app
 2. At the top in the search bar, type: "calculator"
