@@ -30,6 +30,7 @@ The calculator app is used for basic math such as adding, subtracting, dividing,
 <br> <br> ![Calculator](https://github.com/nspolak/Test02/blob/main/calculator.png)
 <br>
 <br>
+
 ### Add the Cost of the Coffee and Sandwich
 1. In the calculator app tap on "1" for the price of the coffee ($1.00)
     * "1" will appear on the screen in the input area
